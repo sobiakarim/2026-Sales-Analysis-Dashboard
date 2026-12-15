@@ -9,6 +9,7 @@ trends, and make more informed business decisions.
 This project demonstrates how raw sales records can be transformed into
 an interactive business intelligence dashboard.
 
+![Overview Dashboard](./Dashboard.png)
 ------------------------------------------------------------------------
 
 ## Why This Dashboard?
